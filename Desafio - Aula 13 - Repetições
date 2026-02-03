@@ -1,0 +1,9 @@
+public static void main(String[] args) {
+        // TODO code application logic here
+        for(int I=1; I<=3; I++){
+        for(int J=0; J<=2; J++)
+            System.out.println(I);
+        }
+    }
+    
+}
